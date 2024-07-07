@@ -60,8 +60,8 @@
     "zip-dir": "^2.0.0"
   },
   "scripts": {
-    "start": "npx gulp",
-    "build": "npx gulp build",
+    "start": "node init && npx gulp",
+    "build": "node init && npx gulp build",
     "docs": "npx gulp docs"
   }
 }
